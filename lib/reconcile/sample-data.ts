@@ -1,0 +1,29 @@
+import 'server-only'
+
+export const SAMPLE_STATEMENT_NAME = 'HDFC_Current_4821_Dec2026.csv'
+
+export const SAMPLE_BANK_CSV = `Date,Narration,Chq./Ref.No.,Value Dt,Withdrawal Amt.,Deposit Amt.,Closing Balance
+01/12/2026,NEFT CR-HDFC0000123-SHARMA TEXTILES PVT LTD-INV 1187,HDFCN52024121845,01/12/2026,,48000.00,612400.00
+03/12/2026,ACH DR-AIRTEL BROADBAND,ACH0091827,03/12/2026,2360.00,,610040.00
+04/12/2026,IMPS-KAVERI AGRO FOODS LLP-INV1192 LESS TDS,ICICR42024121103,04/12/2026,,49000.00,659040.00
+06/12/2026,NEFT CR-SBIN0004521-DECCAN POLYMERS LTD,SBINR52024121562,06/12/2026,,42000.00,701040.00
+07/12/2026,RTGS CR-UTIB0001290-GUJ FASTNRS N TOOLS,UTIBN62024121477,07/12/2026,,25000.00,726040.00
+09/12/2026,NEFT CR-KKBK0000958-BENGAL PKG CO,KKBKH12024121690,09/12/2026,,28000.00,754040.00
+10/12/2026,UPI/OUT/OFFICE SUPPLIES,UPI63811020,10/12/2026,4180.00,,749860.00
+12/12/2026,RTGS CR-FDRL0001102-MALABAR SPC EXPORTS-DEC PMT,FDRLR32024121288,12/12/2026,,50000.00,799860.00
+15/12/2026,NEFT CR-YESB0000017-ORBIT CONSULTING LLP,YESBN22024121534,15/12/2026,,54000.00,853860.00
+16/12/2026,SALARY BATCH DEC-26,SAL122026,16/12/2026,186000.00,,667860.00
+18/12/2026,IMPS-RANADE ENGG WORKS,IDIBR92024121801,18/12/2026,,17700.00,685560.00`
+
+export const SAMPLE_INVOICE_LEDGER = `Open invoices — Accounts Receivable ledger (all amounts in INR, inclusive of GST)
+
+Invoice No | Buyer | Contact | Invoice Date | Due Date | Amount | Notes
+INV-2412-1187 | Sharma Textiles Pvt. Ltd. | Rajesh Sharma | 02 Nov 2026 | 02 Dec 2026 | 48000 | Fabric rolls
+INV-2412-1192 | Kaveri Agro Foods LLP | Lakshmi Iyer | 05 Nov 2026 | 05 Dec 2026 | 50000 | Contract job work (TDS u/s 194C applicable)
+INV-2412-1203 | Deccan Polymers Ltd. | Anil Kulkarni | 09 Nov 2026 | 09 Dec 2026 | 45000 | HDPE granules; buyer mentioned 2 damaged bags on call
+INV-2412-1209 | Gujarat Fasteners & Tools | Hetal Patel | 11 Nov 2026 | 11 Dec 2026 | 25000 | Hex bolts
+INV-2412-1215 | Bengal Packaging Co. | Sourav Banerjee | 14 Nov 2026 | 14 Dec 2026 | 38000 | Corrugated boxes
+INV-2412-1221 | Nilgiri Hospitality Group | Priya Menon | 08 Nov 2026 | 08 Dec 2026 | 40000 | Linen supply
+INV-2412-1226 | Malabar Spices Exports | Thomas Mathew | 16 Nov 2026 | 16 Dec 2026 | 30000 | Packaging film batch 1
+INV-2412-1230 | Malabar Spices Exports | Thomas Mathew | 18 Nov 2026 | 18 Dec 2026 | 20000 | Packaging film batch 2
+INV-2412-1234 | Orbit Consulting LLP | Neha Kapoor | 20 Nov 2026 | 20 Dec 2026 | 60000 | Professional services retainer (TDS u/s 194J applicable)`
